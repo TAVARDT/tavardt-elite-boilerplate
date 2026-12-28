@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://ag.tavardt.com">
+    <img src="https://ag.tavardt.com/assets/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
+  </a>
+</p>
+
+
 [🇺🇸 English](#english) | [🇧🇷 Português](#português)
 
 <a id="english"></a>
