@@ -4,8 +4,13 @@
   </a>
 </p>
 
-
+<div align="center">
+  <p>
 [🇺🇸 English](#english) | [🇧🇷 Português](#português)
+  </p>
+</div>
+
+***
 
 <a id="english"></a>
 # TAVARDT Elite Boilerplate
